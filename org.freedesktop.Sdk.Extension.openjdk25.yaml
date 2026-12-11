@@ -124,9 +124,9 @@ modules:
       - ln -sr $FLATPAK_DEST/maven/bin/mvn $FLATPAK_DEST/maven/bin/mvnDebug $FLATPAK_DEST/bin
     sources:
       - type: file
-        url: http://archive.apache.org/dist/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.tar.gz
+        url: http://archive.apache.org/dist/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz
         dest-filename: apache-maven-bin.tar.gz
-        sha512: 57d2db6b37e7582119137ade544557bba741b29e62109ef81539a2bdfd6d0e641fdd5d8edb014af1816d0510deac6fac8f347433b3a1aa36316ba85aa77b8119
+        sha512: 7d3df2acfb4fd2a6e0e2bd19509e336484cc7c205e6c26bdba4cf5656a6513ee64d97e8de0350eb484b8e905c9b4b0058b9a14086293fed788599b593a3c16ff
         x-checker-data:
           type: anitya
           project-id: 1894
@@ -145,9 +145,9 @@ modules:
       - ln -sr $FLATPAK_DEST/gradle/bin/gradle $FLATPAK_DEST/bin
     sources:
       - type: file
-        url: https://services.gradle.org/distributions/gradle-9.9.2-bin.zip
+        url: https://services.gradle.org/distributions/gradle-9.9.4-bin.zip
         dest-filename: gradle-bin.zip
-        sha512: cb84aa33e3f0b6d116dd5930a721808dbe3180e5c8531e4e9dd93191522e90ad9a10ed19c2e087c4e377345b078147ab4eaf7e0eeae350c081e00ee7293eb83f
+        sha512: 38c4d4617ec20dfbab65d6f888b02baec0b19ea5e89ae42bc01030caebf0d0126a78b4b031411f9694f57cdca1fb0415a4460f88e5bbcc84e5a16cf9f2e8610d
         x-checker-data:
           type: json
           url: https://api.github.com/repos/gradle/gradle/releases
